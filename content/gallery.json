@@ -1,0 +1,290 @@
+[
+  {
+    "id": "dom-elefante-30",
+    "artist": "dom-elefante",
+    "title": "Rose & dagger",
+    "styles": [
+      "American Traditional"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-30.jpg",
+      "alt": "A red rose and long red dagger tattoo on a forearm"
+    }
+  },
+  {
+    "id": "jj-sawyer-13",
+    "artist": "jj-sawyer",
+    "title": "Skull in a helmet",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-13.jpg",
+      "alt": "A black-and-grey skull wearing a helmet, tattooed on a forearm"
+    }
+  },
+  {
+    "id": "carlos-dias-60",
+    "artist": "carlos-dias",
+    "title": "Red octopus",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-60.jpg",
+      "alt": "A red octopus with curling tentacles tattooed on an upper arm"
+    }
+  },
+  {
+    "id": "chris-bectkel-43",
+    "artist": "chris-bectkel",
+    "title": "Cherry blossoms",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-43.jpg",
+      "alt": "A branch of pink cherry blossoms tattooed on a thigh"
+    }
+  },
+  {
+    "id": "dom-elefante-38",
+    "artist": "dom-elefante",
+    "title": "Samurai backpiece",
+    "styles": [
+      "Japanese"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-38.jpg",
+      "alt": "A large black-and-grey samurai mask tattoo covering the back"
+    }
+  },
+  {
+    "id": "jj-sawyer-14",
+    "artist": "jj-sawyer",
+    "title": "Oni mask",
+    "styles": [
+      "Japanese"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-14.jpg",
+      "alt": "A red-faced oni mask tattoo with teeth and curling smoke"
+    }
+  },
+  {
+    "id": "carlos-dias-57",
+    "artist": "carlos-dias",
+    "title": "Anchor & wheel",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-57.jpg",
+      "alt": "An anchor behind a ship’s wheel, tattooed in black and grey"
+    }
+  },
+  {
+    "id": "chris-bectkel-48",
+    "artist": "chris-bectkel",
+    "title": "Sacred portrait",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-48.jpg",
+      "alt": "A portrait of Jesus with rays radiating around his head"
+    }
+  },
+  {
+    "id": "dom-elefante-35",
+    "artist": "dom-elefante",
+    "title": "Red rose",
+    "styles": [
+      "American Traditional"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-35.jpg",
+      "alt": "A bright red rose with green leaves tattooed on the back of a hand"
+    }
+  },
+  {
+    "id": "jj-sawyer-17",
+    "artist": "jj-sawyer",
+    "title": "Shrouded skull",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-17.jpg",
+      "alt": "A black-and-grey skull framed by swirling bands on an arm"
+    }
+  },
+  {
+    "id": "carlos-dias-62",
+    "artist": "carlos-dias",
+    "title": "Swallow",
+    "styles": [
+      "American Traditional"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-62.jpg",
+      "alt": "A colorful swallow in flight tattooed on an upper arm"
+    }
+  },
+  {
+    "id": "chris-bectkel-51",
+    "artist": "chris-bectkel",
+    "title": "Portrait & flowers",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-51.jpg",
+      "alt": "A black-and-grey portrait framed by flowers"
+    }
+  },
+  {
+    "id": "dom-elefante-34",
+    "artist": "dom-elefante",
+    "title": "Tiger head",
+    "styles": [
+      "American Traditional"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-34.jpg",
+      "alt": "A roaring tiger head tattooed across the abdomen"
+    }
+  },
+  {
+    "id": "jj-sawyer-25",
+    "artist": "jj-sawyer",
+    "title": "Skull sleeve",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-25.jpg",
+      "alt": "A shaded skull at the top of a black-and-grey sleeve"
+    }
+  },
+  {
+    "id": "carlos-dias-59",
+    "artist": "carlos-dias",
+    "title": "Winged eye",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-59.jpg",
+      "alt": "A stylized winged eye tattooed on an upper arm"
+    }
+  },
+  {
+    "id": "chris-bectkel-45",
+    "artist": "chris-bectkel",
+    "title": "Tree & roots",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-45.jpg",
+      "alt": "A tree with exposed roots tattooed along a forearm"
+    }
+  },
+  {
+    "id": "dom-elefante-36",
+    "artist": "dom-elefante",
+    "title": "Color portrait",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-36.jpg",
+      "alt": "A vivid blue-and-orange portrait tattoo on an upper arm"
+    }
+  },
+  {
+    "id": "jj-sawyer-10",
+    "artist": "jj-sawyer",
+    "title": "Eye & waves",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-10.jpg",
+      "alt": "A shaded eye and waves wrapping around an arm"
+    }
+  },
+  {
+    "id": "carlos-dias-55",
+    "artist": "carlos-dias",
+    "title": "Red skull",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-55.jpg",
+      "alt": "An angular red skull tattooed on an arm"
+    }
+  },
+  {
+    "id": "chris-bectkel-50",
+    "artist": "chris-bectkel",
+    "title": "Warrior",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-50.jpg",
+      "alt": "A heavily detailed armored figure tattooed in black and grey"
+    }
+  },
+  {
+    "id": "dom-elefante-40",
+    "artist": "dom-elefante",
+    "title": "Flowering branches",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/dom-elefante-40.jpg",
+      "alt": "Colorful flowering branches tattooed from hip to ribs"
+    }
+  },
+  {
+    "id": "jj-sawyer-21",
+    "artist": "jj-sawyer",
+    "title": "Black heart",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/jj-sawyer-21.jpg",
+      "alt": "A dark heart with flames and a ribbon tattooed on an arm"
+    }
+  },
+  {
+    "id": "carlos-dias-58",
+    "artist": "carlos-dias",
+    "title": "Playing-card design",
+    "styles": [
+      "Color"
+    ],
+    "image": {
+      "src": "/assets/work/carlos-dias-58.jpg",
+      "alt": "An illustrated card-shaped tattoo on an arm"
+    }
+  },
+  {
+    "id": "chris-bectkel-46",
+    "artist": "chris-bectkel",
+    "title": "Shaded ornament",
+    "styles": [
+      "Black & Grey"
+    ],
+    "image": {
+      "src": "/assets/work/chris-bectkel-46.jpg",
+      "alt": "A detailed black-and-grey composition tattooed on a thigh"
+    }
+  }
+]

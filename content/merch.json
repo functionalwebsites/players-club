@@ -1,0 +1,9 @@
+{
+  "heroImage": "/assets/studio/merch-display.jpg",
+  "categories": [
+    { "id": "shirts", "label": "Shirts" },
+    { "id": "hats", "label": "Hats" },
+    { "id": "prints", "label": "Prints" }
+  ],
+  "products": []
+}

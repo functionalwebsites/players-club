@@ -1,0 +1,37 @@
+{
+  "name": "Players Club Tattoo Parlor",
+  "city": "Huntington Beach, CA",
+  "established": 2010,
+  "origin": "https://playersclubtattoo.com",
+  "street": "18822 Beach Boulevard, Suite 113",
+  "locality": "Huntington Beach, CA 92648",
+  "hours": "Daily, noon to 10 p.m.",
+  "phone": "+17149680658",
+  "phoneDisplay": "(714) 968-0658",
+  "textNumber": "+17149680658",
+  "socials": [
+    { "label": "Instagram", "url": "https://www.instagram.com/playersclubtattoo/" },
+    { "label": "Facebook", "url": "https://www.facebook.com/playersclubtattoo/" }
+  ],
+  "orderDmUrl": "https://ig.me/m/playersclubtattoo",
+  "hero": { "src": "/assets/studio/players-club-tattoo-wall.jpg", "alt": "Painted tattoo lettering and skulls on display inside Players Club Tattoo Parlor" },
+  "heroSmall": "/assets/studio/players-club-tattoo-wall-small.jpg",
+  "heroGallery": [
+    { "src": "/assets/studio/interior.jpg", "small": "/assets/studio/interior-small.jpg" },
+    { "src": "/assets/studio/welcome-partition.jpg", "small": "/assets/studio/welcome-partition-small.jpg" }
+  ],
+  "heroSign": { "src": "/assets/players-club-tattoo-window-sign.png", "alt": "Players Club Tattoo Parlor" },
+  "interior": { "src": "/assets/studio/interior.jpg", "alt": "Tattoo stations beneath walls covered in framed flash at Players Club" },
+  "paintedSign": { "src": "/assets/studio/come-back-soon.jpg", "alt": "Gold and red Come Back Soon lettering on a partition inside the shop" },
+  "walkInsSign": { "src": "/assets/studio/walk-ins-welcome.jpg", "alt": "Purple hand-painted Walk Ins Welcome sandwich board outside the shop" },
+  "intro": "Custom tattoos, classic flash, and body piercing in Huntington Beach. Walk-ins and appointments welcome.",
+  "piercing": {
+    "name": "Kayla",
+    "heroImage": "/assets/studio/piercing-display.jpg",
+    "intro": "Body piercing with implant-grade jewelry at Players Club Tattoo Parlor.",
+    "bio": "",
+    "photo": null,
+    "socials": [],
+    "services": []
+  }
+}
